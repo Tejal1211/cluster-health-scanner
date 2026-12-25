@@ -14,7 +14,7 @@ Cluster Health Scanner (CHS) is an end-to-end diagnostic tool for evaluating the
 - **Clear verdicts:** CHS compares each metric with a precalibrated baseline for the accelerator and reports a clear health status for every test result instead of raw logs.
 - **Extensible:** Plug-in architecture that lets users [add their own tests](docs/test-development.md).
 
-## How CHS works
+# How CHS works
 
 A run goes through three stages:
 
