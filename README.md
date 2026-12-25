@@ -4,7 +4,7 @@ Cluster Health Scanner (CHS) is an end-to-end diagnostic tool for evaluating the
 
 > **Note:** Looking for the legacy v1 (`cluster_diag` / Helm `health_runner`) implementation? It is preserved under the [`legacy-archive`](https://github.com/GoogleCloudPlatform/cluster-health-scanner/tree/legacy-archive) tag.
 
-## Why use CHS
+# Why use CHS
 
 - **Unified:** One tool, one set of commands, and one report format for TPUs and GPUs, including day-zero support for next-generation architectures.
 - **Multiple environments:** Native support for Kubernetes, Slurm, and standalone TPU and GPU VMs. CHS automatically detects the scheduler and accelerator (machine type), so you don't need to specify them.
